@@ -28,7 +28,8 @@
      coverAlt     : 표지 대체 텍스트
      coverNote    : 표지 아래 작은 메모 (선택)                     예) "표지 시안"
      edition      : 판본 코드 (선택)                              예) "AS01 · K261218-03"
-     publishedAt  : 발행일 YYYY-MM-DD (선택)
+     publishedAt  : 초판 발행 시기 "YYYY-MM" 또는 "YYYY-MM-DD" (선택)   예) "2026-12"
+     publishedNote: 발행·판매 상태 메모 (선택, 표시용 아님)            예) "초판 발행 2026. 12. · 전자책 12. 25. 오픈 예정"
      actions      : [{ type: "preview" | "link", label, href?, external?, style? }]
 
    preview 전용 필드
@@ -62,7 +63,8 @@ window.ASHREI_BOOKS = [
     priceNote: "전자책 12,000원<br>ISBN 979-11-993506-1-8 · 12.25 오픈 예정",
     sourceNote: "1648년 런던 초판 완역",
     edition: "AS01 · K261218-03",
-    publishedAt: "2026-12-25",
+    publishedAt: "2026-12",
+    publishedNote: "초판 발행 2026. 12. · 전자책 12. 25. 오픈 예정",
     actions: [
       { type: "preview", label: "1강 →" },
       {
