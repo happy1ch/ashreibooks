@@ -93,12 +93,12 @@ window.ASHREI_BOOKS = [
     coverNote: "최종 표지",
     status: "upcoming",
     statusLabel: "출간 예정",
-    statusNote: "2026년 12월 25일 출간 예정<br>ISBN 발급 예정",
+    statusNote: "2026년 12월 28일 출간 예정<br>ISBN 979-11-993506-2-5",
     format: "신국판 248쪽",
     price: "15,000원",
-    priceNote: "전자책 10,000원",
+    priceNote: "전자책 10,000원<br>ISBN 979-11-993506-3-2",
     sourceNote: "1822년 런던 F. Westley 전집 제4권(글래스고 Chalmers and Collins 공동 판매) 완역 · 1837년 글래스고판 대조",
-    publishedAt: "2026-12-25",
+    publishedAt: "2026-12-28",
     actions: [
       {
         type: "link",
