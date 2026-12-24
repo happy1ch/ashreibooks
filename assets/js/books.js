@@ -29,7 +29,7 @@
      coverNote    : 표지 아래 작은 메모 (선택)                     예) "표지 시안"
      edition      : 판본 코드 (선택)                              예) "AS01 · K261218-03"
      publishedAt  : 초판 발행 시기 "YYYY-MM" 또는 "YYYY-MM-DD" (선택)   예) "2026-12"
-     publishedNote: 발행·판매 상태 메모 (선택, 표시용 아님)            예) "초판 발행 2026. 12. · 전자책 12. 25. 오픈 예정"
+     publishedNote: 발행·판매 상태 메모 (선택, 표시용 아님)            예) "초판 발행(ISBN 기준) 2026. 12. · 전자책 교보 검수 중"
      actions      : [{ type: "preview" | "link", label, href?, external?, style? }]
 
    preview 전용 필드
@@ -57,14 +57,14 @@ window.ASHREI_BOOKS = [
     coverNote: "",
     status: "available",
     statusLabel: "판매 중",
-    statusNote: "교보문고 POD 판매 중 (v2.5.1 교체 검수중)<br>ISBN 979-11-993506-0-1",
+    statusNote: "교보문고 POD 판매 중 (v2.5.1 개정 교체 검수중)<br>ISBN 979-11-993506-0-1",
     format: "신국판 356쪽",
     price: "18,000원",
-    priceNote: "전자책 12,000원 (검수중)<br>ISBN 979-11-993506-1-8 · 12.25 오픈 예정",
+    priceNote: "전자책 12,000원 (교보 검수 중 · 오픈 일정 조율 중)<br>ISBN 979-11-993506-1-8",
     sourceNote: "1648년 런던 초판 완역",
     edition: "AS01 · K261224-01",
     publishedAt: "2026-12-25",
-    publishedNote: "초판 발행 2026. 12. 25. · POD 교체 신청·eBook 검수중",
+    publishedNote: "초판 발행(ISBN 기준) 2026. 12. 25. · POD 교체 검수중 · eBook 재검수 진행 (성탄절·교보 적체로 리뉴얼 오픈 12.28~31 예상)",
     actions: [
       { type: "preview", label: "1강 →" },
       {
@@ -93,14 +93,14 @@ window.ASHREI_BOOKS = [
     coverNote: "최종 표지",
     status: "upcoming",
     statusLabel: "출간 예정",
-    statusNote: "2026년 12월 28일 출간 예정 · 교보 신청완료<br>ISBN 979-11-993506-2-5",
+    statusNote: "출간 예정 (교보 표지 정정·검수 중 · 오픈 일정 조율 중)<br>ISBN 979-11-993506-2-5",
     format: "신국판 240쪽",
     price: "15,000원",
-    priceNote: "전자책 10,000원 (교보 검수중)<br>ISBN 979-11-993506-3-2",
+    priceNote: "전자책 10,000원 (정정 표지 검수중)<br>ISBN 979-11-993506-3-2",
     sourceNote: "1822년 런던 F. Westley 전집 제4권(글래스고 Chalmers and Collins 공동 판매) 완역 · 1837년 글래스고판 대조",
     edition: "AS02 · K261224-02",
     publishedAt: "2026-12-28",
-    publishedNote: "2026. 12. 28. 출간 예정 · POD 상품코드 1400001368304 · eBook E000014003142",
+    publishedNote: "발행 예정(ISBN 기준) 2026. 12. 28. · eBook 정정 표지 검수중 · POD 표지 정정 반려 회신 대기 · 실제 오픈 연말~1월 초 예상",
     actions: [
       {
         type: "link",
@@ -127,14 +127,14 @@ window.ASHREI_BOOKS = [
     coverNote: "표지 시안",
     status: "upcoming",
     statusLabel: "출간 예정",
-    statusNote: "2027년 1월 4일 출간 예정 · ISBN 신청중<br>ISBN 979-11-993506-4-9 (신청)",
+    statusNote: "2027년 1월 4일 발행 예정 · ISBN 접수 (발급 후 교보 등록)<br>ISBN 979-11-993506-4-9 (접수)",
     format: "신국판 396쪽",
     price: "20,000원",
-    priceNote: "전자책 13,000원<br>ISBN 979-11-993506-5-6 (신청)",
+    priceNote: "전자책 13,000원<br>ISBN 979-11-993506-5-6 (접수)",
     sourceNote: "1655 · 1653년판 대조 복원 완역",
     edition: "AS03 · K261224-03",
     publishedAt: "2027-01-04",
-    publishedNote: "초판 발행 예정 2027. 01. 04. · 12.24 국립중앙도서관 ISBN 2건 접수 완료",
+    publishedNote: "발행 예정(ISBN 기준) 2027. 01. 04. · 12.24 국립중앙도서관 ISBN 2건 접수 완료 (12.28 오전 발급 예상) · 발급 후 교보 등록",
     actions: [
       {
         type: "link",
